@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["-e", "require('http').createServer((q,r)=>{let p='.'+new URL(q.url,'http://l').pathname;if(p==='./') p='./index.html';require('fs').readFile(p,(e,d)=>{if(e){r.writeHead(404);r.end('Not found');}else{const ext=p.split('.').pop();const types={html:'text/html',css:'text/css',js:'application/javascript',png:'image/png',jpg:'image/jpeg',pdf:'application/pdf'};r.writeHead(200,{'Content-Type':types[ext]||'application/octet-stream'});r.end(d);}});}).listen(8080,()=>console.log('Serving on 8080'))"],
+      "port": 8080
+    }
+  ]
+}

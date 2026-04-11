@@ -1,0 +1,39 @@
+# ═══════════════════════════════════════════════════════════
+# RAG Document Retrieval Agent — Environment Variables
+# Copy this file to .env and replace placeholder values
+#   cp env.example .env
+# IMPORTANT: Never commit .env with real credentials
+# ═══════════════════════════════════════════════════════════
+
+# ─────────────────────────────────────────────
+# n8n Login Credentials
+# ─────────────────────────────────────────────
+N8N_USER=admin
+N8N_PASSWORD=your-secure-password-here
+
+# ─────────────────────────────────────────────
+# PostgreSQL Database
+# Used by n8n for workflow/execution storage
+# and for agent task logging
+# ─────────────────────────────────────────────
+POSTGRES_USER=agent
+POSTGRES_PASSWORD=your-db-password-here
+
+# ─────────────────────────────────────────────
+# Google Gemini API Key
+# Used for: Chat model + embedding model
+#           (models/gemini-embedding-001)
+# Get yours at: https://aistudio.google.com/apikey
+# ─────────────────────────────────────────────
+GOOGLE_GEMINI_API_KEY=your-gemini-api-key-here
+
+# ─────────────────────────────────────────────
+# Google OAuth2 Credentials
+# Used for: Google Drive (document retrieval),
+#           Google Sheets (Agent Memory sheet —
+#           memory tab, loaded_documents tab,
+#           log_blocked tab)
+# Set up at: https://console.cloud.google.com
+# ─────────────────────────────────────────────
+GOOGLE_CLIENT_ID=your-google-client-id
+GOOGLE_CLIENT_SECRET=your-google-client-secret

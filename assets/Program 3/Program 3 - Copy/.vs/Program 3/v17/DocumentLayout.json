@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\15023\\Downloads\\CIS Artifacts\\CIS 199\\Program 3\\Program 3 - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF1587DF-7313-42B2-A1C2-7E8D24ACB782}|Program 3\\Program 3.csproj|c:\\users\\15023\\downloads\\cis artifacts\\cis 199\\program 3\\program 3 - copy\\program 3\\cateringcontractcalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF1587DF-7313-42B2-A1C2-7E8D24ACB782}|Program 3\\Program 3.csproj|solutionrelative:program 3\\cateringcontractcalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF1587DF-7313-42B2-A1C2-7E8D24ACB782}|Program 3\\Program 3.csproj|C:\\Users\\15023\\Downloads\\CIS Artifacts\\CIS 199\\Program 3\\Program 3 - Copy\\program 3\\cateringcontractcalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF1587DF-7313-42B2-A1C2-7E8D24ACB782}|Program 3\\Program 3.csproj|solutionrelative:program 3\\cateringcontractcalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CateringContractCalc.cs",
+              "DocumentMoniker": "C:\\Users\\15023\\Downloads\\CIS Artifacts\\CIS 199\\Program 3\\Program 3 - Copy\\Program 3\\CateringContractCalc.cs",
+              "RelativeDocumentMoniker": "Program 3\\CateringContractCalc.cs",
+              "ToolTip": "C:\\Users\\15023\\Downloads\\CIS Artifacts\\CIS 199\\Program 3\\Program 3 - Copy\\Program 3\\CateringContractCalc.cs",
+              "RelativeToolTip": "Program 3\\CateringContractCalc.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwDsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T21:32:21.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CateringContractCalc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\15023\\Downloads\\CIS Artifacts\\CIS 199\\Program 3\\Program 3 - Copy\\Program 3\\CateringContractCalc.cs",
+              "RelativeDocumentMoniker": "Program 3\\CateringContractCalc.cs",
+              "ToolTip": "C:\\Users\\15023\\source\\repos\\Program 3\\Program 3\\CateringContractCalc.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\source\\repos\\Program 3\\Program 3\\CateringContractCalc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T20:40:51.661Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
